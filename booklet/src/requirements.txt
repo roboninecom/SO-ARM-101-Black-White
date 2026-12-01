@@ -1,0 +1,8 @@
+numpy
+pillow
+trimesh
+cascadio
+manifold3d
+svglib
+reportlab
+qrcode
