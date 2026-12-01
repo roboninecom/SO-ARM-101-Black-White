@@ -17,6 +17,26 @@ Open the `.3mf` projects in Bambu Studio. Check the printer and filament setting
 
 ![Preview of the SO-ARM101 print projects](printing_parts/3mf/3mf%20files%20preview.PNG)
 
+## Assembly instruction
+
+Source for the A5 booklet (v1.6) is in [booklet](booklet). It keeps only the models and pictograms the pages use.
+
+3D models (`booklet/cad_step`):
+
+- `SO101 Screws Follower.STEP` — follower assembly steps
+- `SO101 Screws Leader.STEP` — leader handle and trigger
+- `motor.step` — servo disks
+
+Pictograms are the `icon_*.png` files in `booklet/renders`, plus the cover image, screwdriver, and logo.
+
+From `booklet/src` (after `pip install -r requirements.txt`):
+
+```
+python build_booklet.py --layout-only
+```
+
+That reuses the renders and writes `booklet/SO-ARM101_assembly_A5_v1.6.pdf`. Drop `--layout-only` to reconvert the STEP files and re-render the 3D pages.
+
 ## Packaging
 
 - [Packaging layout (R3)](packing/SO-ARM101%20Visual%20layout%20R3.pdf)
