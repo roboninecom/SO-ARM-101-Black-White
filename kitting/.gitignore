@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+page3_preview.png
+
+# Earlier drafts. Current sheet stays in the project root.
+archive/SO-ARM101_KITTING_BOXES_v0.0.pdf
+archive/SO-ARM101_KITTING_BOXES_v0.1.pdf
+archive/SO-ARM101_KITTING_BOXES_v0.2.pdf
+archive/SO-ARM101_KITTING_BOXES_v0.3.pdf
+archive/SO-ARM101_KITTING_BOXES_v0.5.pdf
+archive/ver 0.3/

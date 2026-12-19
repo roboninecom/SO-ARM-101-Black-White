@@ -42,3 +42,7 @@ That reuses the renders and writes `booklet/SO-ARM101_assembly_A5_v1.6.pdf`. Dro
 - [Packaging layout (R3)](packing/SO-ARM101%20Visual%20layout%20R3.pdf)
 - [Box dimensions (R2)](packing/SO-ARM101%20Box%20sizes%20R2.pdf)
 - [EPE foam tray dimensions (R2)](packing/EPE%20SO-ARM101%20tray%20dimensions%20R2.png)
+
+## Kitting
+
+Warehouse box-in-box packing sheet and its source are in [kitting](kitting). Current sheet: [SO-ARM101_KITTING_BOXES_v0.7.pdf](kitting/SO-ARM101_KITTING_BOXES_v0.7.pdf).
