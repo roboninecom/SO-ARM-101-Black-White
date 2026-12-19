@@ -1,6 +1,6 @@
 # SO-ARM101 combined A5 assembly instruction v1.7
 
-The renderer adapts the [SO-ARM102 projection and depth test](https://github.com/roboninecom/SO-ARM-102-Kitting-Assembly-Instruction/tree/97e3c93/illustrations) to the two [SO101 STEP assemblies](../step/README.md). It writes PNG directly. The layout uses the [v1.5 PDF](../booklet/SO-ARM101_assembly_A5_v1.5.pdf), the existing Robonine wordmark and the previous mounting illustration in `mount.png`. The archived v1.6 build is independent.
+The renderer adapts the [SO-ARM102 projection and depth test](https://github.com/roboninecom/SO-ARM-102-Kitting-Assembly-Instruction/tree/97e3c93/illustrations) to the two [SO101 STEP assemblies](../step/README.md). It writes PNG directly. The layout uses the [v1.5 PDF](assets/SO-ARM101_assembly_A5_v1.5.pdf), the existing Robonine wordmark and the previous mounting illustration in `mount.png`. The [archived v1.6 project](../assembly-booklet/archive/booklet/) is independent. The current build reads the wordmark and [part icons](assets/icons/) from `illustrations/assets/`.
 
 ## Rebuild
 

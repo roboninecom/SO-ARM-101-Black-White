@@ -1,6 +1,6 @@
 # Robonine SO-ARM101 Black & White
 
-3D printing projects and packaging drawings for Robonine’s black-and-white version of the SO-ARM101 robot arm.
+3D printing projects, assembly instructions and packaging drawings for Robonine’s black-and-white version of the SO-ARM101 robot arm.
 
 ## 3D printing
 
@@ -17,33 +17,32 @@ Open the `.3mf` projects in Bambu Studio. Check the printer and filament setting
 
 ![Preview of the SO-ARM101 print projects](printing_parts/3mf/3mf%20files%20preview.PNG)
 
-## Assembly instruction
+## Assembly booklet v1.7
 
-### SO-ARM101 Leader + Follower v1.7
+[Download the Leader + Follower booklet (A5 PDF)](assembly-booklet/SO-ARM101_assembly_A5_v1.7.pdf) or [browse the 32 page images](assembly-booklet/leader-follower/pages/).
 
-[Combined 32-page A5 PDF](assembly-booklet/SO-ARM101_assembly_A5_v1.7.pdf) and [page images](assembly-booklet/leader-follower/pages/). Page image numbers match the PDF, including the cover. Printed numbers start on PDF page 2.
+The booklet covers both arms in 23 assembly steps. The servo ID diagrams on PDF pages 5 and 19 highlight the cables in yellow. Page 32 includes the software QR code and Robonine contact details. PNG filenames follow PDF page order. Printed page 1 follows the cover.
 
-The [build](illustrations/README.md) uses [two assemblies](step/README.md) and the [v1.5 layout](booklet/SO-ARM101_assembly_A5_v1.5.pdf). The [Excel step list](steps.xlsx) is automatically refreshed from JSON during every build. Run python illustrations/sync_steps.py --watch for live updates while editing. The current illustrated steps and quantities are in [steps.json](steps.json).
+For a folded A5 booklet, print all 32 pages in booklet mode on eight double-sided A4 sheets.
 
-### Archived v1.6 workflow
+### Build from the repository root
 
-Source for the A5 booklet (v1.6) is in [booklet](booklet). It keeps only the models and pictograms the pages use.
+Use Python 3.10+, Node.js and FreeCAD 1.1. See the [build guide](illustrations/README.md) for setup and individual page edits.
 
-3D models (`booklet/cad_step`):
-
-- `SO101 Screws Follower.STEP` — follower assembly steps
-- `SO101 Screws Leader.STEP` — leader handle and trigger
-- `motor.step` — servo disks
-
-Pictograms are the `icon_*.png` files in `booklet/renders`, plus the cover image, screwdriver, and logo.
-
-From `booklet/src` (after `pip install -r requirements.txt`):
-
-```
-python build_booklet.py --layout-only
+```powershell
+python -m pip install -r requirements.txt
+python illustrations/build.py
 ```
 
-That reuses the renders and writes `booklet/SO-ARM101_assembly_A5_v1.6.pdf`. Drop `--layout-only` to reconvert the STEP files and re-render the 3D pages.
+Review the preview in `_preview/v1.7/`. To publish the PDF and all PNGs to [assembly-booklet](assembly-booklet/), run `python illustrations/build.py --reuse-views --publish` after rendering. After replacing either [STEP assembly](step/README.md), rebuild with `python illustrations/build.py --refresh` first.
+
+### Edit the instructions
+
+- Edit [steps.json](steps.json) for parts, servo IDs and hardware. Count preparation screws separately from fasteners installed during assembly.
+- Each build refreshes [steps.xlsx](steps.xlsx) when the JSON changes. Run `python illustrations/sync_steps.py --watch` for live updates. The exporter requires `@oai/artifact-tool`.
+- Edit [views.py](illustrations/views.py) for 3D views and [booklet.py](illustrations/booklet.py) for page layout. The [layout assets](illustrations/assets/) include the v1.5 PDF, wordmark and part icons.
+
+The [archived v1.6 project](assembly-booklet/archive/booklet/) is independent of the current build.
 
 ## Packaging
 

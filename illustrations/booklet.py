@@ -13,6 +13,7 @@ INK = (.09, .09, .09)
 GREY = (.47, .46, .44)
 GOLD = (1, .8, .15)
 WHITE = (1, 1, 1)
+ASSETS = Path(__file__).resolve().parent / 'assets'
 NAME = "SO-ARM101_assembly_A5_v1.7"
 
 
@@ -95,7 +96,7 @@ def cards(p,root,row,arm):
             left=0 if arm=='Follower' else 268
             icon=pair.crop((left,0,left+255,170))
         else:
-            icon=Image.open(root/'booklet'/'renders'/f'icon_{part}.png').convert('RGB')
+            icon=Image.open(ASSETS/'icons'/f'icon_{part}.png').convert('RGB')
         box=ImageChops.difference(icon,Image.new('RGB',icon.size,'white')).getbbox()
         icon=icon.crop(box)
         icon=ImageChops.multiply(icon,Image.new('RGB',icon.size,(246,244,240)))
@@ -147,7 +148,7 @@ def motor_map(p,folder,leader):
 
 def build_booklet(root,steps,dest):
     views = root/'_preview'/'views'
-    master = fitz.open(root/'booklet'/'SO-ARM101_assembly_A5_v1.5.pdf')
+    master = fitz.open(ASSETS/'SO-ARM101_assembly_A5_v1.5.pdf')
     assert len(master)==32
     doc = fitz.open()
     toc=[]
@@ -181,7 +182,7 @@ def build_booklet(root,steps,dest):
         return im.crop(tuple(round(u/.24) for u in box))
 
     p=page('SO-ARM101')
-    place(p,(205,20,390,65),root/'booklet'/'src'/'wm_cache.png',False)
+    place(p,(205,20,390,65),ASSETS/'wm_cache.png',False)
     text(p,297.6,88,'SO-ARM101',23,align=.5)
     text(p,297.6,105,'A I   R O B O T   A R M     /     L E A D E R   +   F O L L O W E R   K I T',8,GREY,.5)
     for arm,x in [('Follower',21),('Leader',307)]:
