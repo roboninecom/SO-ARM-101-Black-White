@@ -19,6 +19,14 @@ Open the `.3mf` projects in Bambu Studio. Check the printer and filament setting
 
 ## Assembly instruction
 
+### SO-ARM101 Leader + Follower v1.7
+
+[Combined 32-page A5 PDF](assembly-booklet/SO-ARM101_assembly_A5_v1.7.pdf) and [page images](assembly-booklet/leader-follower/pages/). Page image numbers match the PDF, including the cover. Printed numbers start on PDF page 2.
+
+The [build](illustrations/README.md) uses [two assemblies](step/README.md) and the [v1.5 layout](booklet/SO-ARM101_assembly_A5_v1.5.pdf). The [Excel step list](steps.xlsx) is automatically refreshed from JSON during every build. Run python illustrations/sync_steps.py --watch for live updates while editing. The current illustrated steps and quantities are in [steps.json](steps.json).
+
+### Archived v1.6 workflow
+
 Source for the A5 booklet (v1.6) is in [booklet](booklet). It keeps only the models and pictograms the pages use.
 
 3D models (`booklet/cad_step`):

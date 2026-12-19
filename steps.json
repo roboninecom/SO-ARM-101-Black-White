@@ -1,0 +1,335 @@
+{
+  "Follower": [
+    {
+      "id": "F1",
+      "parts": {
+        "base": 1,
+        "motor": 1
+      },
+      "hardware": {
+        "M2×6": 4
+      },
+      "reference": "step_F1",
+      "view": null,
+      "servo_id": 1,
+      "preparation": {
+        "M3×6": 1
+      }
+    },
+    {
+      "id": "F2",
+      "parts": {
+        "holder_j1": 1
+      },
+      "hardware": {
+        "M2×6": 2
+      },
+      "reference": "step_F2",
+      "view": null
+    },
+    {
+      "id": "F3",
+      "parts": {
+        "rotation_pitch": 1,
+        "holder_j2": 1
+      },
+      "hardware": {
+        "M3×5": 8
+      },
+      "reference": "step_F3",
+      "view": null
+    },
+    {
+      "id": "F4",
+      "parts": {
+        "motor": 1,
+        "upper_arm": 1
+      },
+      "hardware": {
+        "M2×6": 4,
+        "M3×5": 8
+      },
+      "reference": "step_F4",
+      "view": null,
+      "servo_id": 2,
+      "preparation": {
+        "M3×6": 1
+      }
+    },
+    {
+      "id": "F5",
+      "parts": {
+        "motor": 1,
+        "under_arm": 1
+      },
+      "hardware": {
+        "M2×6": 4,
+        "M3×5": 8
+      },
+      "reference": "step_F5",
+      "view": null,
+      "servo_id": 3,
+      "preparation": {
+        "M3×6": 1
+      }
+    },
+    {
+      "id": "F6",
+      "parts": {
+        "holder_j4": 1,
+        "motor": 1
+      },
+      "hardware": {
+        "M2×6": 4
+      },
+      "reference": "step_F6",
+      "view": null,
+      "servo_id": 4,
+      "preparation": {
+        "M3×6": 1
+      }
+    },
+    {
+      "id": "F7",
+      "parts": {
+        "wrist": 1,
+        "motor": 1
+      },
+      "hardware": {
+        "M2×6": 2,
+        "M3×5": 8
+      },
+      "reference": "step_F7",
+      "view": null,
+      "servo_id": 5
+    },
+    {
+      "id": "F8",
+      "parts": {
+        "gripper_body": 1,
+        "servo_disk": 1
+      },
+      "hardware": {
+        "M3 nut": 2,
+        "M3×5": 4,
+        "M3×6": 1
+      },
+      "reference": "step_F8",
+      "view": null
+    },
+    {
+      "id": "F9",
+      "parts": {
+        "moving_jaw": 1,
+        "motor": 1
+      },
+      "hardware": {
+        "M3×5": 8,
+        "M2×6": 4
+      },
+      "reference": "step_F9",
+      "view": null,
+      "servo_id": 6,
+      "preparation": {
+        "M3×6": 1
+      }
+    },
+    {
+      "id": "F9b",
+      "parts": {
+        "camera": 1,
+        "cam_mount": 1
+      },
+      "hardware": {
+        "M3×8": 2,
+        "M2×8": 4,
+        "M2 nut": 4
+      },
+      "reference": "step_F9b",
+      "view": null
+    },
+    {
+      "id": "F10",
+      "parts": {
+        "ws_plate": 1,
+        "adapter": 1
+      },
+      "hardware": {
+        "M2.5×6": 4
+      },
+      "reference": "step_F10",
+      "view": null
+    },
+    {
+      "id": "F11",
+      "parts": {
+        "r9_logo": 1
+      },
+      "hardware": {
+        "M2×6": 4
+      },
+      "reference": "step_F11",
+      "view": null
+    }
+  ],
+  "Leader": [
+    {
+      "id": "L1",
+      "parts": {
+        "base": 1,
+        "motor": 1
+      },
+      "hardware": {
+        "M2×6": 4
+      },
+      "reference": "step_F1",
+      "view": null,
+      "servo_id": 1,
+      "preparation": {
+        "M3×6": 1
+      }
+    },
+    {
+      "id": "L2",
+      "parts": {
+        "holder_j1": 1
+      },
+      "hardware": {
+        "M2×6": 2
+      },
+      "reference": "step_F2",
+      "view": null
+    },
+    {
+      "id": "L3",
+      "parts": {
+        "rotation_pitch": 1,
+        "holder_j2": 1
+      },
+      "hardware": {
+        "M3×5": 8
+      },
+      "reference": "step_F3",
+      "view": null
+    },
+    {
+      "id": "L4",
+      "parts": {
+        "motor": 1,
+        "upper_arm": 1
+      },
+      "hardware": {
+        "M2×6": 4,
+        "M3×5": 8
+      },
+      "reference": "step_F4",
+      "view": null,
+      "servo_id": 2,
+      "preparation": {
+        "M3×6": 1
+      }
+    },
+    {
+      "id": "L5",
+      "parts": {
+        "motor": 1,
+        "under_arm": 1
+      },
+      "hardware": {
+        "M2×6": 4,
+        "M3×5": 8
+      },
+      "reference": "step_F5",
+      "view": null,
+      "servo_id": 3,
+      "preparation": {
+        "M3×6": 1
+      }
+    },
+    {
+      "id": "L6",
+      "parts": {
+        "holder_j4": 1,
+        "motor": 1
+      },
+      "hardware": {
+        "M2×6": 4
+      },
+      "reference": "step_F6",
+      "view": null,
+      "servo_id": 4,
+      "preparation": {
+        "M3×6": 1
+      }
+    },
+    {
+      "id": "L7",
+      "parts": {
+        "wrist": 1,
+        "motor": 1
+      },
+      "hardware": {
+        "M2×6": 2,
+        "M3×5": 8
+      },
+      "reference": "step_F7",
+      "view": null,
+      "servo_id": 5
+    },
+    {
+      "id": "L8",
+      "parts": {
+        "wrist_leader": 1,
+        "handle": 1,
+        "servo_disk": 1
+      },
+      "hardware": {
+        "M3×5": 4,
+        "M2×6": 1,
+        "M3×6": 1
+      },
+      "reference": "leader_wrist_handle",
+      "view": null
+    },
+    {
+      "id": "L9",
+      "parts": {
+        "motor": 1,
+        "trigger": 1
+      },
+      "hardware": {
+        "M3×5": 4,
+        "M2×6": 4
+      },
+      "reference": "leader_trigger_motor",
+      "view": null,
+      "servo_id": 6,
+      "preparation": {
+        "M3×6": 1
+      }
+    },
+    {
+      "id": "L10",
+      "parts": {
+        "ws_plate": 1,
+        "adapter": 1
+      },
+      "hardware": {
+        "M2.5×6": 4
+      },
+      "reference": "step_L10",
+      "view": null
+    },
+    {
+      "id": "L11",
+      "parts": {
+        "r9_logo": 1
+      },
+      "hardware": {
+        "M2×6": 4
+      },
+      "reference": "step_L11",
+      "view": null
+    }
+  ]
+}
