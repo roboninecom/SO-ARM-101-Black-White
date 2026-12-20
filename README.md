@@ -2,9 +2,11 @@
 
 3D printing projects, assembly instructions and packaging drawings for Robonine’s black-and-white version of the SO-ARM101 robot arm.
 
+[Bill of materials](docs/bom.md) · [3D printing and STEP files](docs/printing.md) · [Assembly booklet (PDF)](assembly-booklet/SO-ARM101_assembly_A5_v1.7.pdf)
+
 ## 3D printing
 
-Open the `.3mf` projects in Bambu Studio. Check the printer and filament settings before slicing.
+The [printing guide](docs/printing.md) lists every part by arm, shows the inventory page and links to both STEP assemblies. Open the `.3mf` projects in Bambu Studio and check the printer and filament settings before slicing.
 
 | Project | File |
 | --- | --- |
